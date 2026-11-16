@@ -1604,7 +1604,7 @@ target_link_libraries(slic3r-shared PUBLIC
         TBB::tbbmalloc
         pugixml::pugixml
         libcereal
-        libdeflate::libdeflate_static
+        libdeflate::libdeflate_shared
         PahoMqttCpp::paho-mqttpp3-static
         OpenSSL::Crypto
 )
