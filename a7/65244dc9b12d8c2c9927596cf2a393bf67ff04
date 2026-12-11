@@ -63,4 +63,4 @@ BUILD: version_3.0.0-alpha15-18-g2cfea28df7
 system: cafb1493421348f8166ac5527de11aa6d83cf943
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Fri Dec 11 07:48:45 PM CET 2026
-tasks: configure_deps build_deps[incomplete]
+tasks: configure_deps build_deps configure[incomplete]
