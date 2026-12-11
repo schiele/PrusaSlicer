@@ -31,3 +31,28 @@ BUILD: version_2.9.8-12-g75249bad5c
 system: cafb1493421348f8166ac5527de11aa6d83cf943
 date: Fri Dec 11 06:54:21 PM CET 2026
 tasks: configure_deps build_deps configure[failed]
+FAILED:
+  Policy CMP0175 is not set: add_custom_command() rejects invalid arguments.
+  Run "cmake --help-policy CMP0175" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+Call Stack (most recent call first):
+  src/libslic3r/CMakeLists.txt:617 (encoding_check)
+This warning is for project developers.  Use -Wno-author or -Wno-policy to
+suppress it.
+
+-- Found JPEG: /usr/lib/libjpeg.so (found version "80")
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+CMake Error at cmake/modules/FindPackageHandleStandardArgs_SLIC3R.cmake:143 (message):
+  Could NOT find wxWidgets (missing: wxWidgets_LIBRARIES
+  wxWidgets_INCLUDE_DIRS) (Required is at least version "3.2")
+Call Stack (most recent call first):
+  /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+  cmake/modules/FindwxWidgets.cmake:990 (find_package_handle_standard_args)
+  src/CMakeLists.txt:44 (find_package)
+
+-- Configuring incomplete, errors occurred!
