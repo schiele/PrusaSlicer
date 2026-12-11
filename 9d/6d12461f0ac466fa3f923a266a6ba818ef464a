@@ -86,3 +86,5 @@ Call Stack (most recent call first):
   src/CMakeLists.txt:44 (find_package)
 
 -- Configuring incomplete, errors occurred!
+======================================================================
+BUILD: version_2.9.8-12-g75249bad5c
