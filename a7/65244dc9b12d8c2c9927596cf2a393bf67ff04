@@ -64,3 +64,27 @@ system: cafb1493421348f8166ac5527de11aa6d83cf943
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Fri Dec 11 07:48:45 PM CET 2026
 tasks: configure_deps build_deps configure[failed]
+FAILED:
+-- Found PahoMqttC: /home/rschiele/git/PrusaSlicer/build/deps/destdir/usr/include
+-- Could NOT find CURL (missing: CURL_DIR)
+-- Falling back to MODULE search for CURL...
+-- Found CURL: /usr/lib/libcurl.so (found version "8.24.0")
+-- Found PkgConfig: /usr/bin/pkg-config (found version "3.0.11")
+-- Found DBus1: /usr/lib/libdbus-1.so
+-- No doxygen found, doxygen related targets wont be defined
+CMake Error at src/slic3r-platform-wx/CMakeLists.txt:30 (find_package):
+  Could not find a configuration file for package "wxWidgets" that is
+  compatible with requested version "3.3".
+
+  The following configuration files were considered but not accepted:
+
+    /usr/lib/cmake/wxWidgets-3.4/wxWidgetsConfig.cmake, version: 3.4.0
+      The version found is not compatible with the version requested.
+    /usr/lib/cmake/wxWidgets-3.2/wxWidgetsConfig.cmake, version: 3.2.12
+      The version found is not compatible with the version requested.
+    /lib/cmake/wxWidgets-3.4/wxWidgetsConfig.cmake, version: 3.4.0
+      The version found is not compatible with the version requested.
+    /lib/cmake/wxWidgets-3.2/wxWidgetsConfig.cmake, version: 3.2.12
+      The version found is not compatible with the version requested.
+
+-- Configuring incomplete, errors occurred!
