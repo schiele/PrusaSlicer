@@ -100,4 +100,4 @@ BUILD: version_3.0.0-alpha15-19-g5408c5ba35
 system: 631cf160b81d8801de6e82080eaecf9a36694129
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Sat Dec 12 09:33:14 AM CET 2026
-tasks: configure_deps build_deps configure build install[incomplete]
+tasks: configure_deps build_deps configure build install
