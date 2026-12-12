@@ -143,4 +143,4 @@ BUILD: version_2.9.8-12-ga45c0c6ec9
 system: 47c467fa8a1b8698e5b34e18b168f6ca3509863c
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Sat Dec 12 07:40:43 AM CET 2026
-tasks: configure_deps[incomplete]
+tasks: configure_deps build_deps[incomplete]
