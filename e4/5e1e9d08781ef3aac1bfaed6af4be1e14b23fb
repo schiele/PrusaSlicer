@@ -3,3 +3,29 @@ system: 9d05b4958584d8e751f0ce2c294f74f8baffc37a
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Wed Dec 16 09:22:23 PM CET 2026
 tasks: configure_deps build_deps configure build[failed]
+FAILED:
+  122 |    int            id;
+      |                   ^
+In member function ‘enable_unguarded’,
+    inlined from ‘enable_step_unguarded’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintBase.hpp:376:108,
+    inlined from ‘set_task_impl’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintBase.hpp:249:52,
+    inlined from ‘set_task_until_object_step_impl’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintBase.hpp:296:28,
+    inlined from ‘slice’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/SLAPrint.cpp:1280:51:
+/home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintState.hpp:57:30: warning: ‘__builtin_memset’ writing 8 bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+   57 |         m_step_enabled[step] = enable;
+      |                              ^
+In member function ‘slice’:
+lto1: note: destination object is likely at address zero
+In member function ‘enable_unguarded’,
+    inlined from ‘enable_step_unguarded’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintBase.hpp:376:108,
+    inlined from ‘set_task_impl’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintBase.hpp:249:52,
+    inlined from ‘set_task_until_object_step_impl’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintBase.hpp:296:28,
+    inlined from ‘slice’ at /home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/Print.cpp:1722:51:
+/home/rschiele/git/PrusaSlicer/src/libslic3r/src/libslic3r/PrintState.hpp:57:30: warning: ‘__builtin_memset’ writing 10 bytes into a region of size 0 overflows the destination [-Wstringop-overflow=]
+   57 |         m_step_enabled[step] = enable;
+      |                              ^
+In member function ‘slice’:
+lto1: note: destination object is likely at address zero
+Copying OCCTWrapper library for tests
+[ 95%] Built target slic3r-shared-tests
+make: *** [Makefile:146: all] Error 2
