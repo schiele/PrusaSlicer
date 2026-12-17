@@ -29,3 +29,5 @@ lto1: note: destination object is likely at address zero
 Copying OCCTWrapper library for tests
 [ 95%] Built target slic3r-shared-tests
 make: *** [Makefile:146: all] Error 2
+======================================================================
+BUILD: version_3.0.0-beta1-18-gfd161fdb52
