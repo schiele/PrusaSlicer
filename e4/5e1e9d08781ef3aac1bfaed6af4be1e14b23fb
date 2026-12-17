@@ -34,4 +34,4 @@ BUILD: version_3.0.0-beta1-18-gfd161fdb52
 system: 9d05b4958584d8e751f0ce2c294f74f8baffc37a
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Thu Dec 17 08:10:32 AM CET 2026
-tasks:[incomplete]
+tasks: configure_deps[incomplete]
