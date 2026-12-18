@@ -141,4 +141,4 @@ BUILD: version_3.0.0-beta1-16-gcca8503de5
 system: fe5e622542772fe70ae20b04a3a6a715bbd263c2
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Fri Dec 18 09:48:26 AM CET 2026
-tasks: configure_deps[incomplete]
+tasks: configure_deps build_deps[incomplete]
