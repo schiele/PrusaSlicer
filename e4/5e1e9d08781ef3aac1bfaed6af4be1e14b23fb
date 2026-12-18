@@ -111,3 +111,28 @@ system: fe5e622542772fe70ae20b04a3a6a715bbd263c2
 tool: 31e3ebb012cd4e99660578502850a586959b6572
 date: Fri Dec 18 08:26:09 AM CET 2026
 tasks: configure_deps build_deps configure[failed]
+FAILED:
+-- Found NLopt in '/usr/lib'.
+-- Using NLopt include directory '/usr/include'.
+-- Using NLopt library '/usr/lib/libnlopt.so'.
+-- EXPAT found in /usr/lib/cmake/expat-2.11.0
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Found PNG: /usr/lib/libpng.so (found version "1.6.59")
+-- Found OpenGL: /usr/lib/libGL.so
+CMake Error at cmake/modules/GlobalDependencies.cmake:43 (find_package):
+  Could not find a package configuration file provided by "GLEW" with any of
+  the following names:
+
+    GLEW.cps
+    glew.cps
+    GLEWConfig.cmake
+    glew-config.cmake
+
+  Add the installation prefix of "GLEW" to CMAKE_PREFIX_PATH or set
+  "GLEW_DIR" to a directory containing one of the above files.  If "GLEW"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+Call Stack (most recent call first):
+  CMakeLists.txt:379 (include)
+
+-- Configuring incomplete, errors occurred!
