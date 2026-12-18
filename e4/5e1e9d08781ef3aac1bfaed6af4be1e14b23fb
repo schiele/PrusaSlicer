@@ -105,3 +105,5 @@ Call Stack (most recent call first):
   CMakeLists.txt:379 (include)
 
 -- Configuring incomplete, errors occurred!
+======================================================================
+BUILD: version_3.0.0-beta1-16-gcca8503de5
